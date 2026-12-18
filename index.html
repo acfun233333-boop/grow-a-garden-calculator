@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google-site-verification" content="45A016v5JulVTiAPfw8WV8_ZdAjnf3reCNEuqM2Y7FA">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F8TZXJ3XPX"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F8TZXJ3XPX');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grow a Garden Mutation Calculator — Roblox Value &amp; WFL</title>
+  <meta name="description" content="Free Roblox Grow a Garden Mutation &amp; Value Calculator. Stack Gold, Rainbow, Shocked, Celestial, Disco &amp; Voidtouched multipliers with WFL trade checker.">
+  <meta name="keywords" content="roblox grow a garden mutation calculator, grow a garden value calculator, grow a garden fruit calculator, candy blossom calculator, grow a garden wfl calculator, grow a garden mutation multipliers">
+  <link rel="canonical" href="https://acfun233333-boop.github.io/grow-a-garden-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Grow a Garden Mutation Calculator — Roblox Value &amp; WFL">
+  <meta property="og:description" content="Compute exact Sheckles value, stacked mutation multipliers, reverse target weight, and Win/Fair/Lose trade comparisons for Roblox Grow a Garden.">
+  <meta property="og:url" content="https://acfun233333-boop.github.io/grow-a-garden-calculator/">
+  <meta property="og:image" content="https://acfun233333-boop.github.io/grow-a-garden-calculator/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Grow a Garden Mutation Calculator — Roblox Value &amp; WFL">
+  <meta name="twitter:description" content="Stack Gold, Rainbow, Shocked, Celestial, Disco &amp; Voidtouched multipliers and check Win/Fair/Lose trades instantly.">
+  <meta name="twitter:image" content="https://acfun233333-boop.github.io/grow-a-garden-calculator/assets/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <meta name="theme-color" content="#166534">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Roblox Grow a Garden Mutation & Value Calculator",
+        "url": "https://acfun233333-boop.github.io/grow-a-garden-calculator/",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Web Browser",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "description": "Free interactive mutation multiplier, crop Sheckles value, reverse weight, and Win/Fair/Lose trade calculator for Roblox Grow a Garden."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does the Roblox Grow a Garden mutation multiplier formula work?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Your Growth Variant (Normal 1x, Gold 20x, or Rainbow 50x) multiplies the sum of all stacked Environmental Mutations: Total Multiplier = Variant × (1 + sum of (Mutation Multiplier - 1)). Final value also scales with (Weight / Base Weight)^2." }
+          },
+          {
+            "@type": "Question",
+            "name": "Which mutations cannot stack together in Grow a Garden?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Wet, Chilled, and Frozen are mutually exclusive (Wet + Chilled combine into Frozen 10x). Similarly, Burnt and Cooked do not stack, Amber stages (Amber, OldAmber, AncientAmber) replace each other, and Sundried upgrades into Paradisal." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the highest mutation multiplier in Grow a Garden?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Dawnbound (150x, exclusive to Sunflowers during the Sun God event) is the highest single environmental mutation, followed by Voidtouched (135x), Disco (125x), Meteoric (125x), Celestial (120x), Galactic (120x), and Shocked (100x)." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/favicon.svg" alt="Grow a Garden Calculator icon" width="26" height="26">
+        <span>Grow a Garden Calculator</span>
+        <span class="brand-badge">2026 Formula</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html" class="active">Calculator</a>
+        <a href="all-mutations-multiplier-list.html">Mutations List</a>
+        <a href="candy-blossom-value-calculator.html">Candy Blossom</a>
+        <a href="trade-wfl-guide.html">WFL Guide</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero-card">
+      <div class="hero-head">
+        <div>
+          <h1>Roblox Grow a Garden Mutation &amp; Value Calculator</h1>
+          <p class="bluf">
+            <strong>Calculate exact Sheckles crop value, stacked mutation multipliers, reverse target weight, and Win/Fair/Lose (WFL) trades</strong> for 38+ crops and 31 environmental mutations—100% free and updated with the squared weight formula.
+          </p>
+        </div>
+        <div class="mode-tabs" role="tablist" aria-label="Calculator Mode">
+          <button type="button" class="mode-tab active" data-mode="calc">🌱 Crop Value</button>
+          <button type="button" class="mode-tab" data-mode="wfl">⚖️ WFL Trade</button>
+        </div>
+      </div>
+
+      <div class="preset-row" id="presetRow">
+        <span class="preset-label">1-Click Presets:</span>
+      </div>
+
+      <div class="calc-grid">
+        <div class="panel">
+          <h2>1. Crop, Weight &amp; Mutations</h2>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="cropSelect">Choose Crop (38+)</label>
+              <select id="cropSelect" class="select"></select>
+            </div>
+            <div class="field">
+              <label for="catFilter">Category Filter</label>
+              <select id="catFilter" class="select">
+                <option value="ALL">All Categories</option>
+                <option value="Event">Event / Limited</option>
+                <option value="Shop">Seed Shop</option>
+                <option value="Night">Night / Blood Moon</option>
+                <option value="Summer">Summer Update</option>
+                <option value="Flower">Flower Pack</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="mini-meta" id="cropMeta" style="margin-bottom:12px;">Base: 100,000¢ at 3 kg · Rarity: Divine</div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="weightInput">Crop Weight (kg)</label>
+              <input id="weightInput" class="input" type="number" step="0.1" min="0.01" value="12">
+              <div class="slider-wrap">
+                <input id="weightSlider" type="range" min="0.1" max="50" step="0.1" value="12" aria-label="Weight slider">
+              </div>
+            </div>
+            <div class="field">
+              <label for="qtyInput">Quantity &amp; Friend Boost (<span id="friendBoostVal">+0%</span>)</label>
+              <div style="display:flex;gap:8px;">
+                <input id="qtyInput" class="input" type="number" min="1" max="999" value="1" style="width:84px;" aria-label="Quantity">
+                <input id="friendBoost" type="range" min="0" max="50" step="10" value="0" style="flex:1;accent-color:var(--green);" aria-label="Friend boost percentage">
+              </div>
+              <div class="mini-meta">Friend Boost: 0% to +50% (10% per friend in server)</div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Growth Variant (Pick 1 — Multiplies All Env Mutations)</label>
+            <div class="variant-row">
+              <button type="button" class="variant-btn" data-variant="normal">Normal<small>1× Base</small></button>
+              <button type="button" class="variant-btn" data-variant="gold">✨ Gold<small>20× Variant</small></button>
+              <button type="button" class="variant-btn active" data-variant="rainbow">🌈 Rainbow<small>50× Variant</small></button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="mutSearch">Environmental Mutations (Click to Stack)</label>
+            <div class="mut-toolbar">
+              <input id="mutSearch" class="input mut-search" type="search" placeholder="Filter mutations (e.g. Shocked, Disco, Frozen, Dawnbound)...">
+              <button type="button" class="btn-ghost" id="clearMutBtn">Clear All</button>
+            </div>
+            <div class="mut-grid" id="mutGrid"></div>
+            <div class="conflict-note" id="conflictNote" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="panel result-sticky">
+          <h2>2. Valuation &amp; Actions</h2>
+          <div class="value-banner">
+            <div class="value-kicker">Estimated Harvest Value</div>
+            <div class="value-main" id="resMain">18.24B Sheckles</div>
+            <div class="value-exact" id="resExact">18,240,000,000 ¢</div>
+          </div>
+
+          <div class="stat-pair">
+            <div class="stat-box">
+              <div class="s-lbl">Total Multiplier</div>
+              <div class="s-val" id="resTotalMult">11,400x</div>
+            </div>
+            <div class="stat-box">
+              <div class="s-lbl">Weight Scaling</div>
+              <div class="s-val" id="resWeightFactor">16.00x</div>
+            </div>
+          </div>
+
+          <div class="breakdown">
+            <strong>Exact Formula Breakdown</strong>
+            <code id="formulaText">100K × (12/3)² × 50x Variant × (1 + 99 + 119 + 9)</code>
+          </div>
+
+          <div class="action-row">
+            <button type="button" class="btn-primary" id="copySummaryBtn">📋 Copy Value</button>
+            <button type="button" class="btn-secondary" id="shareLinkBtn">🔗 Share Link</button>
+          </div>
+          <div class="trade-actions">
+            <button type="button" class="btn-secondary" id="addMyOfferBtn">➕ My Trade Offer</button>
+            <button type="button" class="btn-secondary" id="addTheirOfferBtn">➕ Their Offer</button>
+          </div>
+          <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+          <div class="reverse-box">
+            <div class="field">
+              <label for="targetValueInput">Reverse Calculator: Target Sheckles Goal</label>
+              <input id="targetValueInput" class="input" type="number" placeholder="e.g. 10000000000 (10B)" min="1">
+            </div>
+            <div class="mini-meta" id="reverseOutput" style="margin-top:6px;">Enter a target Sheckles goal above to see required crop weight.</div>
+          </div>
+        </div>
+      </div>
+
+      <section class="wfl-panel" id="wflPanel" aria-label="Win Fair Lose Trade Calculator">
+        <h2 style="margin:18px 0 8px;">⚖️ Grow a Garden WFL (Win / Fair / Lose) Trade Checker</h2>
+        <p class="mini-meta" style="margin:0 0 12px;">Configure each fruit above and click <strong>My Trade Offer</strong> or <strong>Their Offer</strong> to compare exact Sheckles values before accepting any Roblox trade.</p>
+        <div class="wfl-grid">
+          <div class="panel">
+            <h2>Your Offer <span class="pill" id="myOfferSum">0 Sheckles</span></h2>
+            <ul class="offer-list" id="myOfferList"></ul>
+          </div>
+          <div class="panel">
+            <h2>Their Offer <span class="pill gold" id="theirOfferSum">0 Sheckles</span></h2>
+            <ul class="offer-list" id="theirOfferList"></ul>
+          </div>
+        </div>
+        <div class="wfl-verdict fair" id="wflVerdict">
+          <span>⚖️ Add fruits to both sides to calculate W / F / L</span><span>0% diff</span>
+        </div>
+      </section>
+    </section>
+
+    <!-- Live Adsterra Native Banner (Below calculator for clean UX) -->
+    <div class="ad-wrap" aria-label="Advertisement">
+      <div id="container-1bdbbdad6a2acc6546c24332c0c0223d"></div>
+      <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/1bdbbdad6a2acc6546c24332c0c0223d"></script>
+    </div>
+
+    <section class="card" id="mutations-table">
+      <h2>Top Grow a Garden Mutation Multipliers Cheat Sheet (2026)</h2>
+      <p>Environmental mutations add together via <code>1 + Σ(Multiplier − 1)</code>, then multiply by your <strong>Gold (20×)</strong> or <strong>Rainbow (50×)</strong> growth variant:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Mutation</th><th>Multiplier</th><th>How to Get (Weather / Event / Pet)</th><th>Stacking Rule</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Dawnbound</strong></td><td><span class="pill gold">150×</span></td><td>Sun God admin event (Sunflower only)</td><td>Stacks with all env</td></tr>
+            <tr><td><strong>Voidtouched</strong></td><td><span class="pill gold">135×</span></td><td>Black Hole admin event</td><td>Stacks with all env</td></tr>
+            <tr><td><strong>Disco / Meteoric</strong></td><td><span class="pill gold">125×</span></td><td>Disco Event / Disco Bee / Meteor Strike</td><td>Stacks with all env</td></tr>
+            <tr><td><strong>Celestial / Galactic</strong></td><td><span class="pill gold">120×</span></td><td>Meteor Shower / Space Travel event</td><td>Stacks with all env</td></tr>
+            <tr><td><strong>Shocked / Paradisal / Alienlike</strong></td><td><span class="pill gold">100×</span></td><td>Thunderstorm / Lightning Rod / Heat combo</td><td>Paradisal replaces Sundried</td></tr>
+            <tr><td><strong>Aurora</strong></td><td><span class="pill">90×</span></td><td>Aurora Borealis weather</td><td>Stacks with all env</td></tr>
+            <tr><td><strong>Sundried</strong></td><td><span class="pill">85×</span></td><td>Heatwave weather</td><td>Upgrades into Paradisal</td></tr>
+            <tr><td><strong>AncientAmber</strong></td><td><span class="pill">50×</span></td><td>Aged Amber mutation</td><td>Replaces Amber / OldAmber</td></tr>
+            <tr><td><strong>Zombified / Molten</strong></td><td><span class="pill">25×</span></td><td>Chicken Zombie pet / Volcano event</td><td>Stacks with all env</td></tr>
+            <tr><td><strong>Frozen / Cooked / Amber</strong></td><td><span class="pill">10×</span></td><td>Wet + Chilled / Cooked Owl / Raptor</td><td>Frozen replaces Wet &amp; Chilled</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:10px;"><a href="all-mutations-multiplier-list.html">View all 31 mutations &amp; full weather trigger list →</a></p>
+    </section>
+
+    <article class="card" id="formula">
+      <h2>How Roblox Grow a Garden Crop Value Is Calculated</h2>
+      <p>Every harvested crop in Roblox Grow a Garden follows a three-part pricing formula:</p>
+      <p><strong>Final Sheckles = Base Value × (Weight ÷ Base Weight)² × Variant (1× / 20× / 50×) × (1 + Sum of (Env Mutation − 1)) × Friend Boost</strong></p>
+      <p>Because weight scales quadratically (<code>Weight²</code>), doubling a Candy Blossom from 6 kg to 12 kg multiplies its sale price by <strong>4×</strong> before mutations even apply. Combine the <strong>Sprinkler Method</strong> (Basic + Advanced + Godly + Master Sprinkler) with a <strong>Lightning Rod</strong> during thunderstorms to stack Rainbow (50×) + Shocked (100×) + Celestial (120×) on a giant fruit for multi-billion Sheckles harvests.</p>
+    </article>
+
+    <section class="card">
+      <h2>Deep-Dive Grow a Garden Strategy Guides</h2>
+      <div class="guide-grid">
+        <a class="guide-link" href="candy-blossom-value-calculator.html">
+          <strong>🍬 Candy Blossom Value Table</strong>
+          <span>Exact weight brackets from 3 kg to 30 kg for Gold and Rainbow Candy Blossoms.</span>
+        </a>
+        <a class="guide-link" href="all-mutations-multiplier-list.html">
+          <strong>⚡ All 31 Mutation Multipliers</strong>
+          <span>Complete weather, admin event &amp; pet mutation tiers plus stacking conflicts.</span>
+        </a>
+        <a class="guide-link" href="huge-fruit-weight-guide.html">
+          <strong>💧 Sprinkler Method Huge Fruit Guide</strong>
+          <span>Step-by-step sprinkler placement to force 20 kg+ divine harvests.</span>
+        </a>
+        <a class="guide-link" href="trade-wfl-guide.html">
+          <strong>⚖️ Grow a Garden WFL Trade Guide</strong>
+          <span>Avoid scams and compare Sheckles vs pet value before clicking accept.</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="card" id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <details open>
+        <summary>Do Gold (20×) and Rainbow (50×) stack together?</summary>
+        <p>No. Gold and Rainbow are Growth Variants, so a single fruit can only roll Normal (1×), Gold (20×), or Rainbow (50×). Your chosen variant then multiplies all stacked environmental mutations.</p>
+      </details>
+      <details>
+        <summary>Why did my Shocked + Frozen total multiplier equal 5,450× instead of 50,000×?</summary>
+        <p>Environmental mutations add together instead of multiplying each other: <code>1 + (100 − 1) + (10 − 1) = 109×</code>. With Rainbow (50×), <code>50 × 109 = 5,450×</code>.</p>
+      </details>
+      <details>
+        <summary>How much does Friend Boost add in a public or private server?</summary>
+        <p>Each Roblox friend in the same server adds +10% to final sell value, up to +50% (1.5×) with five friends online.</p>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>More Free Game Calculators &amp; Browser Utilities</h2>
+      <div class="guide-grid">
+        <a class="guide-link" href="https://acfun233333-boop.github.io/minecraft-anvil-order/">
+          <strong>⚒️ Minecraft Anvil Order Calculator</strong>
+          <span>Compute the exact cheapest binary merge tree to avoid "Too Expensive!" in 1.21+.</span>
+        </a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/snowman-smash/">
+          <strong>☃️ Snowman Smash Hub</strong>
+          <span>Free 60fps Christmas ragdoll browser game with 12 unlockable holiday weapons.</span>
+        </a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/krillion-practice/">
+          <strong>🦐 Krillion 25s Rarity Trivia</strong>
+          <span>Train obscure +100 answers across 12 trivia categories before the timer hits zero.</span>
+        </a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/london-most-wanted-guide/">
+          <strong>🚓 London Most Wanted 3D Guide</strong>
+          <span>Full 30-mission checklist, Tower Bridge jump walkthrough &amp; collectible tracker.</span>
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>&copy; 2026 Grow a Garden Calculator. Independent Roblox fan utility; not affiliated with Roblox Corporation.</div>
+        <div><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms</a></div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
