@@ -8,6 +8,8 @@
 
 ## Canonical URLs
 - Live Calculator & WFL Tool: https://acfun233333-boop.github.io/grow-a-garden-calculator/
+- Spanish Calculator (ES): https://acfun233333-boop.github.io/grow-a-garden-calculator/es/
+- Portuguese Calculator (PT-BR): https://acfun233333-boop.github.io/grow-a-garden-calculator/pt/
 - Candy Blossom Value Chart: https://acfun233333-boop.github.io/grow-a-garden-calculator/candy-blossom-value-calculator.html
 - Bone Blossom Value Calculator: https://acfun233333-boop.github.io/grow-a-garden-calculator/bone-blossom-value-calculator.html
 - Dawnbound Sunflower Calculator: https://acfun233333-boop.github.io/grow-a-garden-calculator/sunflower-dawnbound-calculator.html
