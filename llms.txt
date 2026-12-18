@@ -21,3 +21,4 @@
 - Sprinkler Method Huge Fruit Guide: https://acfun233333-boop.github.io/grow-a-garden-calculator/huge-fruit-weight-guide.html
 - Grow a Garden WFL Trade Guide: https://acfun233333-boop.github.io/grow-a-garden-calculator/trade-wfl-guide.html
 - Source Repository: https://github.com/acfun233333-boop/grow-a-garden-calculator
+- Japanese Version (日本語): https://acfun233333-boop.github.io/grow-a-garden-calculator/ja/

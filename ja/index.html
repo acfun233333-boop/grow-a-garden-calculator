@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google-site-verification" content="45A016v5JulVTiAPfw8WV8_ZdAjnf3reCNEuqM2Y7FA">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F8TZXJ3XPX"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F8TZXJ3XPX');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ロブロックス Grow a Garden 変異・価値・WFLトレード計算機 (2026)</title>
+  <meta name="description" content="ロブロックス Grow a Garden（庭を育てる）の無料変異倍率・シェクル価値・WFLトレード計算機。38種以上の作物と31種の変異（レインボー50倍・ショック100倍・セレスティアル120倍・ドーンバウンド150倍）に完全対応。">
+  <meta name="keywords" content="grow a garden 計算機, ロブロックス grow a garden 変異 倍率, キャンディブロッサム 価値 計算, grow a garden WFL トレード, ロブロックス 庭を育てる 攻略">
+  <link rel="canonical" href="https://acfun233333-boop.github.io/grow-a-garden-calculator/ja/">
+  <link rel="alternate" hreflang="en" href="https://acfun233333-boop.github.io/grow-a-garden-calculator/">
+  <link rel="alternate" hreflang="es" href="https://acfun233333-boop.github.io/grow-a-garden-calculator/es/">
+  <link rel="alternate" hreflang="pt" href="https://acfun233333-boop.github.io/grow-a-garden-calculator/pt/">
+  <link rel="alternate" hreflang="ja" href="https://acfun233333-boop.github.io/grow-a-garden-calculator/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://acfun233333-boop.github.io/grow-a-garden-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="ロブロックス Grow a Garden 変異・価値・WFLトレード計算機">
+  <meta property="og:description" content="重量二乗公式と31種の変異ルール（競合自動判定）で正確なシェクル価値とトレード損得（WFL）を瞬時に計算。">
+  <meta property="og:url" content="https://acfun233333-boop.github.io/grow-a-garden-calculator/ja/">
+  <meta property="og:image" content="https://acfun233333-boop.github.io/grow-a-garden-calculator/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta name="theme-color" content="#166534">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "ロブロックス Grow a Garden 変異・価値計算機 (日本語)",
+        "inLanguage": "ja",
+        "url": "https://acfun233333-boop.github.io/grow-a-garden-calculator/ja/",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Web Browser",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+        "description": "Roblox Grow a Garden の38種以上の作物・31種の環境変異・重量二乗スケーリング・WFLトレード比較に対応した無料計算ツール。"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Grow a Garden の変異倍率はどう計算されますか？",
+            "acceptedAnswer": { "@type": "Answer", "text": "成長バリアント（ノーマル1倍・ゴールド20倍・レインボー50倍）に、全環境変異の加算合計「1 + Σ(変異倍率 - 1)」を掛け合わせます。さらに重量は (重量 ÷ 基本重量)^2 の二乗で価格が増えます。" }
+          },
+          {
+            "@type": "Question",
+            "name": "一緒に重複しない変異の組み合わせはどれですか？",
+            "acceptedAnswer": { "@type": "Answer", "text": "Wet・Chilled・Frozen は重複不可（Wet+ChilledはFrozen 10倍に統合）、BurntとCooked、SundriedとParadisal、Amber系の3段階は互いに上書きされるため同時スタックできません。" }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="../assets/favicon.svg" alt="Grow a Garden 計算機アイコン" width="26" height="26">
+        <span>Grow a Garden 計算機</span>
+        <span class="brand-badge">JA · 2026</span>
+      </a>
+      <nav class="nav" aria-label="メインナビゲーション">
+        <a href="../index.html">EN</a>
+        <a href="../es/index.html">ES</a>
+        <a href="../pt/index.html">PT</a>
+        <a href="index.html" class="active">日本語</a>
+        <a href="../all-mutations-multiplier-list.html">変異一覧</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero-card">
+      <div class="hero-head">
+        <div>
+          <h1>ロブロックス Grow a Garden 変異倍率・価値・WFL計算機</h1>
+          <p class="bluf">
+            <strong>38種以上の作物と31種の環境変異から正確なシェクル価値・合計倍率・目標重量の逆算・トレード損得（WFL）を瞬時に計算</strong>。重量二乗公式と競合変異の自動切替に対応・完全無料＆ログイン不要です。
+          </p>
+        </div>
+        <div class="mode-tabs" role="tablist" aria-label="計算モード">
+          <button type="button" class="mode-tab active" data-mode="calc">🌱 作物価値</button>
+          <button type="button" class="mode-tab" data-mode="wfl">⚖️ WFLトレード</button>
+        </div>
+      </div>
+
+      <div class="preset-row" id="presetRow">
+        <span class="preset-label">人気プリセット:</span>
+      </div>
+
+      <div class="calc-grid">
+        <div class="panel">
+          <h2>1. 作物・重量・変異を選択</h2>
+          <div class="field-row">
+            <div class="field">
+              <label for="cropSelect">作物を選択 (38種+)</label>
+              <select id="cropSelect" class="select"></select>
+            </div>
+            <div class="field">
+              <label for="catFilter">カテゴリ絞込</label>
+              <select id="catFilter" class="select">
+                <option value="ALL">すべて表示</option>
+                <option value="Event">イベント限定</option>
+                <option value="Shop">シードショップ</option>
+                <option value="Night">ナイト / ブラッドムーン</option>
+                <option value="Summer">サマーアップデート</option>
+                <option value="Flower">フラワーパック</option>
+              </select>
+            </div>
+          </div>
+          <div class="mini-meta" id="cropMeta" style="margin-bottom:12px;">Base: 100,000¢ at 3 kg · Rarity: Divine</div>
+          <div class="field-row">
+            <div class="field">
+              <label for="weightInput">作物の重さ (kg)</label>
+              <input id="weightInput" class="input" type="number" step="0.1" min="0.01" value="12">
+              <div class="slider-wrap"><input id="weightSlider" type="range" min="0.1" max="50" step="0.1" value="12" aria-label="重量スライダー"></div>
+            </div>
+            <div class="field">
+              <label for="qtyInput">個数＆フレンドブースト (<span id="friendBoostVal">+0%</span>)</label>
+              <div style="display:flex;gap:8px;">
+                <input id="qtyInput" class="input" type="number" min="1" max="999" value="1" style="width:84px;" aria-label="個数">
+                <input id="friendBoost" type="range" min="0" max="50" step="10" value="0" style="flex:1;accent-color:var(--green);" aria-label="フレンドブースト">
+              </div>
+              <div class="mini-meta">同サーバーのフレンド1人ごとに+10%（最大+50%）</div>
+            </div>
+          </div>
+          <div class="field">
+            <label>成長バリアント（1つ選択：全環境変異に乗算）</label>
+            <div class="variant-row">
+              <button type="button" class="variant-btn" data-variant="normal">Normal<small>1倍</small></button>
+              <button type="button" class="variant-btn" data-variant="gold">✨ Gold<small>20倍</small></button>
+              <button type="button" class="variant-btn active" data-variant="rainbow">🌈 Rainbow<small>50倍</small></button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="mutSearch">環境変異（クリックで複数スタック）</label>
+            <div class="mut-toolbar">
+              <input id="mutSearch" class="input mut-search" type="search" placeholder="変異を検索 (Shocked, Celestial, Disco, Frozen...)">
+              <button type="button" class="btn-ghost" id="clearMutBtn">全解除</button>
+            </div>
+            <div class="mut-grid" id="mutGrid"></div>
+            <div class="conflict-note" id="conflictNote" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="panel result-sticky">
+          <h2>2. 査定結果＆アクション</h2>
+          <div class="value-banner">
+            <div class="value-kicker">推定売却価格</div>
+            <div class="value-main" id="resMain">18.24B Sheckles</div>
+            <div class="value-exact" id="resExact">18,240,000,000 ¢</div>
+          </div>
+          <div class="stat-pair">
+            <div class="stat-box"><div class="s-lbl">合計倍率</div><div class="s-val" id="resTotalMult">11,400x</div></div>
+            <div class="stat-box"><div class="s-lbl">重量倍率</div><div class="s-val" id="resWeightFactor">16.00x</div></div>
+          </div>
+          <div class="breakdown"><strong>計算内訳:</strong> <span id="formulaText"></span></div>
+          <div class="action-row">
+            <button type="button" class="btn-primary" id="copySummaryBtn">📋 結果をコピー</button>
+            <button type="button" class="btn-secondary" id="shareLinkBtn">🔗 共有リンク</button>
+          </div>
+          <div class="action-row" style="margin-top:8px;">
+            <button type="button" class="btn-secondary" id="addMyOfferBtn">＋ 自分の提示に追加</button>
+            <button type="button" class="btn-secondary" id="addTheirOfferBtn">＋ 相手の提示に追加</button>
+          </div>
+          <div class="reverse-box">
+            <label for="targetValueInput">🎯 目標シェクルから必要重量(kg)を逆算</label>
+            <input id="targetValueInput" class="input" type="number" placeholder="例: 1000000000 (1B)">
+            <div class="mini-meta" id="reverseOutput" style="margin-top:6px;">目標金額を入力すると必要なkg数を表示します。</div>
+          </div>
+          <div class="toast" id="toast" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <section class="wfl-panel" id="wflPanel">
+        <h2>⚖️ WFL トレード損得チェッカー（Win / Fair / Lose）</h2>
+        <div class="wfl-verdict fair" id="wflVerdict"><span>双方の作物を追加してトレード判定</span><span>0%</span></div>
+        <div class="wfl-cols">
+          <div class="offer-box"><h3>自分の提示 (<span id="myOfferSum">0</span>)</h3><ul class="offer-list" id="myOfferList"></ul></div>
+          <div class="offer-box"><h3>相手の提示 (<span id="theirOfferSum">0</span>)</h3><ul class="offer-list" id="theirOfferList"></ul></div>
+        </div>
+      </section>
+    </section>
+
+    <div class="ad-wrap" aria-label="Advertisement">
+      <div id="container-1bdbbdad6a2acc6546c24332c0c0223d"></div>
+      <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/1bdbbdad6a2acc6546c24332c0c0223d"></script>
+    </div>
+
+    <section class="card">
+      <h2>2026年 最強環境変異倍率ランキング（上位早見表）</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>変異名</th><th>倍率</th><th>主な発生条件</th><th>重複ルール</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Dawnbound</strong></td><td><span class="pill gold">150×</span></td><td>サンゴッドイベント（ヒマワリ限定）</td><td>他環境変異と併用可</td></tr>
+            <tr><td><strong>Voidtouched</strong></td><td><span class="pill gold">135×</span></td><td>ブラックホール管理者イベント</td><td>他環境変異と併用可</td></tr>
+            <tr><td><strong>Disco / Meteoric</strong></td><td><span class="pill gold">125×</span></td><td>ディスコビー / メテオストライク</td><td>他環境変異と併用可</td></tr>
+            <tr><td><strong>Celestial / Galactic</strong></td><td><span class="pill gold">120×</span></td><td>流星群 / 宇宙イベント</td><td>他環境変異と併用可</td></tr>
+            <tr><td><strong>Shocked / Paradisal</strong></td><td><span class="pill gold">100×</span></td><td>雷雨・避雷針 / 熱波進化</td><td>ParadisalはSundriedを上書き</td></tr>
+            <tr><td><strong>Frozen / Cooked</strong></td><td><span class="pill">10×</span></td><td>Wet+Chilled統合 / Cooked Owl</td><td>FrozenはWet・Chilledと競合</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🎮 その他の無料日本語ゲーム計算機</h2>
+      <div class="guide-grid">
+        <a class="guide-link" href="https://acfun233333-boop.github.io/robux-tax-calculator/ja/"><strong>💰 ロバックス30%手数料＆DevEx円換算</strong><span>ゲームパス逆算・PLS DONATE 40%・最新0.0038ドル対応</span></a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/the-forge-calculator/ja/"><strong>🔥 The Forge 鉱石倍率＆特性計算機</strong><span>29種以上の鉱石と10%〜30%パッシブ閾値を検証</span></a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/minecraft-anvil-order/ja/"><strong>⚒️ マイクラ1.21+ 金床エンチャント計算機</strong><span>メイス・最強剣・ブーツのコスト上限回避</span></a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/snowman-smash/ja/"><strong>☃️ スノーマンスマッシュ</strong><span>インストール不要60fpsクリスマス物理ゲーム</span></a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>&copy; 2026 Grow a Garden Calculator (JA). 非公式Robloxファンツール。</div>
+        <div><a href="../index.html">English</a> · <a href="../about.html">About</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></div>
+      </div>
+    </footer>
+  </main>
+  <script src="../data.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>
