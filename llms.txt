@@ -22,3 +22,4 @@
 - Grow a Garden WFL Trade Guide: https://acfun233333-boop.github.io/grow-a-garden-calculator/trade-wfl-guide.html
 - Source Repository: https://github.com/acfun233333-boop/grow-a-garden-calculator
 - Japanese Version (日本語): https://acfun233333-boop.github.io/grow-a-garden-calculator/ja/
+- Simplified Chinese (简体中文): https://acfun233333-boop.github.io/grow-a-garden-calculator/zh/

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google-site-verification" content="45A016v5JulVTiAPfw8WV8_ZdAjnf3reCNEuqM2Y7FA">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F8TZXJ3XPX"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F8TZXJ3XPX');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roblox 种植花园（Grow a Garden）变异倍率与交易 WFL 计算器 (2026)</title>
+  <meta name="description" content="免费 Roblox Grow a Garden（种植花园）作物谢克尔价值、31种变异倍率与 WFL 交易防骗计算器。支持 Bone Blossom、Candy Blossom、彩虹50x、雷击100x、天界120x与重量平方精确公式。">
+  <meta name="keywords" content="grow a garden 计算器, roblox 种植花园 变异倍率, 糖果花 价值计算, grow a garden 交易 WFL, roblox 种植花园 攻略">
+  <link rel="canonical" href="https://acfun233333-boop.github.io/grow-a-garden-calculator/zh/">
+  <link rel="alternate" hreflang="en" href="https://acfun233333-boop.github.io/grow-a-garden-calculator/">
+  <link rel="alternate" hreflang="es" href="https://acfun233333-boop.github.io/grow-a-garden-calculator/es/">
+  <link rel="alternate" hreflang="pt" href="https://acfun233333-boop.github.io/grow-a-garden-calculator/pt/">
+  <link rel="alternate" hreflang="ja" href="https://acfun233333-boop.github.io/grow-a-garden-calculator/ja/">
+  <link rel="alternate" hreflang="zh-CN" href="https://acfun233333-boop.github.io/grow-a-garden-calculator/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://acfun233333-boop.github.io/grow-a-garden-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="Roblox 种植花园（Grow a Garden）变异倍率与 WFL 交易计算器">
+  <meta property="og:description" content="38+ 作物与 31 种环境变异（自动判定互斥冲突）、重量平方公式与双方交易 WFL 损益对比，完全免费免登录。">
+  <meta property="og:url" content="https://acfun233333-boop.github.io/grow-a-garden-calculator/zh/">
+  <meta property="og:image" content="https://acfun233333-boop.github.io/grow-a-garden-calculator/assets/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta name="theme-color" content="#166534">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Roblox 种植花园（Grow a Garden）变异倍率与 WFL 计算器","inLanguage":"zh-CN","url":"https://acfun233333-boop.github.io/grow-a-garden-calculator/zh/","applicationCategory":"GameApplication","operatingSystem":"Web Browser","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"description":"支持 38+ 作物、31 种变异倍率（彩虹50x/雷击100x/天界120x）、重量平方缩放与 WFL 交易估价的免费工具。"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Grow a Garden 的变异倍率到底是怎么算的？","acceptedAnswer":{"@type":"Answer","text":"核心公式为：基础价 × (重量÷均重)² × 生长变异(普通1x/黄金20x/彩虹50x) × (1 + Σ(环境变异-1))。注意雷击(100x)+冰冻(10x)是相加得 109x，再乘彩虹 50x = 5,450x，而非直接相乘。"}},{"@type":"Question","name":"哪些环境变异不能同时叠加？","acceptedAnswer":{"@type":"Answer","text":"Wet/Chilled/Frozen 互斥（Wet+Chilled 会合成为 Frozen 10x）；Burnt 与 Cooked 互斥；Sundried 与 Paradisal 互斥；Amber 系列三阶段会互相覆盖。"}}]}]}</script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="../assets/favicon.svg" alt="Grow a Garden 计算器" width="26" height="26">
+        <span>种植花园计算器</span>
+        <span class="brand-badge">中文 · 2026</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="../index.html">EN</a>
+        <a href="../es/index.html">ES</a>
+        <a href="../pt/index.html">PT</a>
+        <a href="../ja/index.html">日本語</a>
+        <a href="index.html" class="active">中文</a>
+        <a href="../all-mutations-multiplier-list.html">变异表(EN)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero-card">
+      <div class="hero-head">
+        <div>
+          <h1>Roblox 种植花园（Grow a Garden）变异倍率、价值与 WFL 交易计算器</h1>
+          <p class="bluf"><strong>覆盖 38+ 热门作物（Bone Blossom、Candy Blossom、Moon Blossom）与 31 种环境变异，按精确重量平方公式与互斥规则实时算出谢克尔价值、目标重量反推与 WFL（赚/平/亏）交易判定——免费免登录。</strong></p>
+        </div>
+        <div class="mode-tabs" role="tablist">
+          <button type="button" class="mode-tab active" data-mode="calc">🌱 作物估价</button>
+          <button type="button" class="mode-tab" data-mode="wfl">⚖️ WFL 交易对比</button>
+        </div>
+      </div>
+
+      <div class="preset-row" id="presetRow"><span class="preset-label">热门神果预设：</span></div>
+
+      <div class="calc-grid">
+        <div class="panel">
+          <h2>1. 选择作物、重量与变异组合</h2>
+          <div class="field-row">
+            <div class="field"><label for="cropSelect">选择作物 (38种+)</label><select id="cropSelect" class="select"></select></div>
+            <div class="field">
+              <label for="catFilter">分类筛选</label>
+              <select id="catFilter" class="select">
+                <option value="ALL">全部分类</option>
+                <option value="Event">活动限定</option>
+                <option value="Shop">种子商店</option>
+                <option value="Night">夜晚 / 血月</option>
+                <option value="Summer">夏日更新</option>
+                <option value="Flower">花卉礼盒</option>
+              </select>
+            </div>
+          </div>
+          <div class="mini-meta" id="cropMeta" style="margin-bottom:12px;">基础数据加载中...</div>
+          <div class="field-row">
+            <div class="field">
+              <label for="weightInput">作物重量 (kg)</label>
+              <input id="weightInput" class="input" type="number" step="0.1" min="0.01" value="12">
+              <div class="slider-wrap"><input id="weightSlider" type="range" min="0.1" max="50" step="0.1" value="12" aria-label="重量滑块"></div>
+            </div>
+            <div class="field">
+              <label for="qtyInput">数量 &amp; 好友加成 (<span id="friendBoostVal">+0%</span>)</label>
+              <div style="display:flex;gap:8px;">
+                <input id="qtyInput" class="input" type="number" min="1" max="999" value="1" style="width:84px;" aria-label="数量">
+                <input id="friendBoost" type="range" min="0" max="50" step="10" value="0" style="flex:1;accent-color:var(--green);" aria-label="好友加成">
+              </div>
+              <div class="mini-meta">同服每多 1 位好友 +10%（上限 +50%）</div>
+            </div>
+          </div>
+          <div class="field">
+            <label>生长变异（单选：与全部环境变异相乘）</label>
+            <div class="variant-row">
+              <button type="button" class="variant-btn" data-variant="normal">普通 Normal<small>1倍</small></button>
+              <button type="button" class="variant-btn" data-variant="gold">✨ 黄金 Gold<small>20倍</small></button>
+              <button type="button" class="variant-btn active" data-variant="rainbow">🌈 彩虹 Rainbow<small>50倍</small></button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="mutSearch">环境变异（点击自由叠加，自动防冲突）</label>
+            <div class="mut-toolbar">
+              <input id="mutSearch" class="input mut-search" type="search" placeholder="搜索变异 (Shocked, Celestial, Disco, Frozen...)">
+              <button type="button" class="btn-ghost" id="clearMutBtn">清空</button>
+            </div>
+            <div class="mut-grid" id="mutGrid"></div>
+            <div class="conflict-note" id="conflictNote" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="panel result-sticky">
+          <h2>2. 精确估价与交易操作</h2>
+          <div class="value-banner">
+            <div class="value-kicker">预估售出总价值</div>
+            <div class="value-main" id="resMain">18.24B Sheckles</div>
+            <div class="value-exact" id="resExact">18,240,000,000 ¢</div>
+          </div>
+          <div class="stat-pair">
+            <div class="stat-box"><div class="s-lbl">总变异倍率</div><div class="s-val" id="resTotalMult">11,400x</div></div>
+            <div class="stat-box"><div class="s-lbl">重量平方系数</div><div class="s-val" id="resWeightFactor">16.00x</div></div>
+          </div>
+          <div class="breakdown"><strong>计算过程：</strong> <span id="formulaText"></span></div>
+          <div class="action-row">
+            <button type="button" class="btn-primary" id="copySummaryBtn">📋 复制估价</button>
+            <button type="button" class="btn-secondary" id="shareLinkBtn">🔗 分享链接</button>
+          </div>
+          <div class="action-row" style="margin-top:8px;">
+            <button type="button" class="btn-secondary" id="addMyOfferBtn">＋ 加入我方报价</button>
+            <button type="button" class="btn-secondary" id="addTheirOfferBtn">＋ 加入对方报价</button>
+          </div>
+          <div class="reverse-box">
+            <label for="targetValueInput">🎯 按目标谢克尔反推所需重量 (kg)</label>
+            <input id="targetValueInput" class="input" type="number" placeholder="例如：1000000000 (1B)">
+            <div class="mini-meta" id="reverseOutput" style="margin-top:6px;">输入目标金额，自动算出需要多重(kg)。</div>
+          </div>
+          <div class="toast" id="toast" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <section class="wfl-panel" id="wflPanel">
+        <h2>⚖️ WFL 交易防骗对比（赚 Win / 平 Fair / 亏 Lose）</h2>
+        <div class="wfl-verdict fair" id="wflVerdict"><span>把双方作物加入下方列表即可自动判定</span><span>0%</span></div>
+        <div class="wfl-cols">
+          <div class="offer-box"><h3>我方出货 (<span id="myOfferSum">0</span>)</h3><ul class="offer-list" id="myOfferList"></ul></div>
+          <div class="offer-box"><h3>对方出货 (<span id="theirOfferSum">0</span>)</h3><ul class="offer-list" id="theirOfferList"></ul></div>
+        </div>
+      </section>
+    </section>
+
+    <div class="ad-wrap" aria-label="Advertisement">
+      <div id="container-1bdbbdad6a2acc6546c24332c0c0223d"></div>
+      <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/1bdbbdad6a2acc6546c24332c0c0223d"></script>
+    </div>
+
+    <section class="card">
+      <h2>2026 顶级环境变异倍率速查榜</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>变异名称</th><th>倍率</th><th>触发条件</th><th>叠加规则</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Dawnbound（破晓）</strong></td><td><span class="pill gold">150×</span></td><td>太阳神活动（向日葵专属）</td><td>可与其余环境变异叠加</td></tr>
+            <tr><td><strong>Voidtouched（虚空）</strong></td><td><span class="pill gold">135×</span></td><td>黑洞管理员事件</td><td>可与其余环境变异叠加</td></tr>
+            <tr><td><strong>Disco / Meteoric</strong></td><td><span class="pill gold">125×</span></td><td>迪斯科蜜蜂 / 陨石坠落</td><td>可与其余环境变异叠加</td></tr>
+            <tr><td><strong>Celestial / Galactic</strong></td><td><span class="pill gold">120×</span></td><td>流星雨 / 银河事件</td><td>可与其余环境变异叠加</td></tr>
+            <tr><td><strong>Shocked / Paradisal</strong></td><td><span class="pill gold">100×</span></td><td>雷暴避雷针 / 热浪进化</td><td>Paradisal 覆盖 Sundried</td></tr>
+            <tr><td><strong>Frozen / Cooked</strong></td><td><span class="pill">10×</span></td><td>Wet+Chilled 合成 / 烤猫头鹰</td><td>Frozen 与 Wet/Chilled 互斥</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🎮 更多中文版 Roblox 与我的世界免费工具</h2>
+      <div class="guide-grid">
+        <a class="guide-link" href="https://acfun233333-boop.github.io/robux-tax-calculator/zh/"><strong>💰 Robux 30% 税率与 2026 DevEx 计算器</strong><span>通行证反推定价、PLS DONATE 40% 与人民币/美元换算</span></a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/the-forge-calculator/zh/"><strong>🔥 Roblox The Forge 矿石与特性计算器</strong><span>40+ 矿石倍率与 10%–30% 特性上限防浪费验证</span></a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/minecraft-anvil-order/zh/"><strong>⚒️ 我的世界 1.21+ 铁砧附魔顺序计算器</strong><span>1.21 重锤与神装防「过于昂贵！」</span></a>
+        <a class="guide-link" href="https://acfun233333-boop.github.io/snowman-smash/zh/"><strong>☃️ 砸雪人解压小游戏（免费直玩）</strong><span>60fps 物理布娃娃 12 种圣诞武器</span></a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>&copy; 2026 Grow a Garden 种植花园计算器。独立玩家工具，与 Roblox Corporation 无关。</div>
+        <div><a href="../index.html">EN</a> · <a href="../ja/index.html">日本語</a> · <a href="index.html">中文</a> · <a href="../es/index.html">ES</a> · <a href="../pt/index.html">PT</a> · <a href="../privacy.html">Privacy</a></div>
+      </div>
+    </footer>
+  </main>
+  <script src="../data.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>
