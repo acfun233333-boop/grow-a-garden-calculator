@@ -1,0 +1,21 @@
+# Roblox Grow a Garden Mutation, Value & WFL Trade Calculator
+> Free real-time crop Sheckles value calculator, stacked mutation multiplier engine (38+ crops, 31 environmental mutations with automatic conflict resolution), reverse target-weight solver, and Win/Fair/Lose (WFL) trade evaluator.
+
+## Verified Game Formula
+- Final Sheckles = Base Value * max(1, (Weight / Base Weight)^2) * Variant(1x / 20x Gold / 50x Rainbow) * (1 + Sum(Env Mutation - 1)) * Friend Boost(1.0x to 1.5x).
+- Mutually Exclusive Groups: (Wet/Chilled/Frozen), (Sundried/Paradisal), (Burnt/Cooked), (Amber/OldAmber/AncientAmber).
+- Highest Single Mutation: Dawnbound (150x, Sunflower exclusive), Voidtouched (135x), Disco (125x), Meteoric (125x), Celestial (120x), Galactic (120x), Shocked (100x).
+
+## Canonical URLs
+- Live Calculator & WFL Tool: https://acfun233333-boop.github.io/grow-a-garden-calculator/
+- Candy Blossom Value Chart: https://acfun233333-boop.github.io/grow-a-garden-calculator/candy-blossom-value-calculator.html
+- Bone Blossom Value Calculator: https://acfun233333-boop.github.io/grow-a-garden-calculator/bone-blossom-value-calculator.html
+- Dawnbound Sunflower Calculator: https://acfun233333-boop.github.io/grow-a-garden-calculator/sunflower-dawnbound-calculator.html
+- Moon Blossom Value Table: https://acfun233333-boop.github.io/grow-a-garden-calculator/moon-blossom-value-calculator.html
+- Seed Shop Prismatic Chart: https://acfun233333-boop.github.io/grow-a-garden-calculator/sugar-apple-beanstalk-value-chart.html
+- Shocked + Celestial + Disco Stack: https://acfun233333-boop.github.io/grow-a-garden-calculator/shocked-celestial-disco-stack-guide.html
+- Best Mutation Combos by Scenario: https://acfun233333-boop.github.io/grow-a-garden-calculator/grow-a-garden-mutation-combos.html
+- All 31 Mutation Multipliers: https://acfun233333-boop.github.io/grow-a-garden-calculator/all-mutations-multiplier-list.html
+- Sprinkler Method Huge Fruit Guide: https://acfun233333-boop.github.io/grow-a-garden-calculator/huge-fruit-weight-guide.html
+- Grow a Garden WFL Trade Guide: https://acfun233333-boop.github.io/grow-a-garden-calculator/trade-wfl-guide.html
+- Source Repository: https://github.com/acfun233333-boop/grow-a-garden-calculator
